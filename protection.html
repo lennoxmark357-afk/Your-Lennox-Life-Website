@@ -346,6 +346,19 @@
   .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
 
+<style>
+/* ===== Share buttons (PREVIEW addition — not live yet) ===== */
+.share-row{margin:16px 0 6px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.card .share-row{margin:12px 0 0}
+.share-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--navy);border:2px solid var(--gold);font:inherit;font-weight:700;padding:9px 18px;border-radius:8px;font-size:.92rem;cursor:pointer;transition:background .15s ease,color .15s ease}
+.share-btn:hover{background:var(--gold-soft)}
+.share-btn svg{flex:none}
+.pagehero .share-btn,.veterans .share-btn{background:transparent;color:#fff;border-color:var(--gold-soft)}
+.pagehero .share-btn:hover,.veterans .share-btn:hover{background:var(--gold);color:var(--navy)}
+.share-note{font-size:.85rem;color:var(--muted)}
+.pagehero .share-note,.veterans .share-note{color:#d8e2f0}
+</style>
+
 <style id="pop-preview-style">
 /* ===== POP PREVIEW: design-only restyle layer (no content changes) ===== */
 :root{ --pop-glow:0 0 0 1px rgba(201,162,39,.55), 0 24px 54px rgba(11,36,71,.22), 0 10px 34px rgba(201,162,39,.28) }
@@ -593,6 +606,7 @@ footer{padding-bottom:120px}
       <div class="prose">
         <div class="eyebrow">The House</div>
         <h2>Mortgage protection</h2>
+        <div class="share-row"><button type="button" class="share-btn" data-share-title="Mortgage Protection" data-share-url="https://yourlennoxlife.com/protection.html#mortgage"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Share this</button><span class="share-note" aria-live="polite"></span></div>
         <p>Mortgage protection is life insurance designed around your home loan. If you die during the years the mortgage is still owed, the benefit can pay the loan down or off, so your family keeps the house without having to keep up the payment on one income — or sell in a hurry at the worst possible time.</p>
         <p>Many designs also include living benefits, so a serious illness or injury during the mortgage years can bring help while you are still living. Coverage is typically set to match the loan and its payoff schedule, and it is underwritten like other life insurance — your health and the contract's terms shape the cost.</p>
         <ul class="ticks">
@@ -671,6 +685,7 @@ footer{padding-bottom:120px}
     <div class="prose">
       <div class="eyebrow">The Final Bill</div>
       <h2>Final expense</h2>
+        <div class="share-row"><button type="button" class="share-btn" data-share-title="Final Expense" data-share-url="https://yourlennoxlife.com/protection.html#final"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Share this</button><span class="share-note" aria-live="polite"></span></div>
       <p>Final expense is a small permanent life insurance policy whose job is the last set of bills: funeral and burial costs, final medical bills, and the small debts that land on a family all at once. It is handled in advance, on purpose, so the people you love are remembering you — not passing a hat, starting a fundraiser, or arguing over money in the hardest week of their lives.</p>
       <ul class="ticks">
         <li><strong>Covers:</strong> end-of-life costs, sized to what a funeral and final bills actually run in your area.</li>
@@ -691,6 +706,7 @@ footer{padding-bottom:120px}
       <div class="prose">
         <div class="eyebrow">The Head Start</div>
         <h2>Child IUL</h2>
+        <div class="share-row"><button type="button" class="share-btn" data-share-title="Child IUL" data-share-url="https://yourlennoxlife.com/protection.html#child"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Share this</button><span class="share-note" aria-live="polite"></span></div>
         <p>A child IUL is an indexed universal life policy started for a child or grandchild, owned by the parent or grandparent. It does two things at once: it locks in permanent life insurance while the child is young and healthy — coverage that can stay with them for life — and it builds cash value over a long runway of birthdays, credited from index performance with the same floor-and-cap design explained on our IUL page.</p>
         <p>Down the road, the grown child can take over the policy, and the cash value can help with life's big moments. Starting young is the whole point: time is the one ingredient nobody can buy later.</p>
         <ul class="ticks">
@@ -727,6 +743,7 @@ footer{padding-bottom:120px}
       <div class="prose">
         <div class="eyebrow">The Workhorse</div>
         <h2>Term life</h2>
+        <div class="share-row"><button type="button" class="share-btn" data-share-title="Term Life" data-share-url="https://yourlennoxlife.com/protection.html#term"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Share this</button><span class="share-note" aria-live="polite"></span></div>
         <p>Term life is straightforward coverage for a set number of years — the years the mortgage is biggest, the kids are home, and your income matters most. It is the most coverage per dollar of premium for most families, which is exactly why it exists: maximum protection for the season of life when losing you would hurt the most, financially.</p>
         <p>When the term ends, the coverage ends — that is the trade, and it should be made with open eyes. For many families the right answer is term now, or term alongside something permanent. Mark will lay both side by side and let the math talk.</p>
         <ul class="ticks">
@@ -853,6 +870,31 @@ footer{padding-bottom:120px}
       var wasOpen = btn.getAttribute('aria-expanded') === 'true';
       btns.forEach(function(b){ if (b !== btn) close(b); });
       if (wasOpen) close(btn); else open(btn);
+    });
+  });
+})();
+</script>
+<script>
+/* ===== Share buttons (PREVIEW addition — not live yet) ===== */
+(function(){
+  function note(btn,msg){
+    var n = btn.parentNode.querySelector('.share-note');
+    if(n){ n.textContent = msg; setTimeout(function(){ n.textContent=''; }, 3200); }
+  }
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url   = btn.getAttribute('data-share-url');
+      var title = btn.getAttribute('data-share-title');
+      var text  = title + ' \u2014 Lennox Benefits Solutions';
+      if (navigator.share) {
+        navigator.share({ title: title, text: text, url: url }).catch(function(){});
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text + ' ' + url).then(
+          function(){ note(btn, 'Link copied \u2014 paste it anywhere to share.'); },
+          function(){ window.prompt('Copy this link:', url); });
+      } else {
+        window.prompt('Copy this link:', url);
+      }
     });
   });
 })();

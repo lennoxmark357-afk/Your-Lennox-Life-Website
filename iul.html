@@ -346,6 +346,19 @@
   .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
 
+<style>
+/* ===== Share buttons (PREVIEW addition — not live yet) ===== */
+.share-row{margin:16px 0 6px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.card .share-row{margin:12px 0 0}
+.share-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--navy);border:2px solid var(--gold);font:inherit;font-weight:700;padding:9px 18px;border-radius:8px;font-size:.92rem;cursor:pointer;transition:background .15s ease,color .15s ease}
+.share-btn:hover{background:var(--gold-soft)}
+.share-btn svg{flex:none}
+.pagehero .share-btn,.veterans .share-btn{background:transparent;color:#fff;border-color:var(--gold-soft)}
+.pagehero .share-btn:hover,.veterans .share-btn:hover{background:var(--gold);color:var(--navy)}
+.share-note{font-size:.85rem;color:var(--muted)}
+.pagehero .share-note,.veterans .share-note{color:#d8e2f0}
+</style>
+
 <style id="pop-preview-style">
 /* ===== POP PREVIEW: design-only restyle layer (no content changes) ===== */
 :root{ --pop-glow:0 0 0 1px rgba(201,162,39,.55), 0 24px 54px rgba(11,36,71,.22), 0 10px 34px rgba(201,162,39,.28) }
@@ -517,6 +530,7 @@ footer{padding-bottom:120px}
     <div class="kicker">Learn the Products</div>
     <h1>Indexed Universal Life, explained plainly</h1>
     <p>An IUL is permanent life insurance first — protection for the people who count on you — with a cash value that can grow over time, credited from the movement of a market index. This page walks through how each piece works, including the parts some sales pitches skip.</p>
+    <div class="share-row"><button type="button" class="share-btn" data-share-title="Indexed Universal Life (IUL)" data-share-url="https://yourlennoxlife.com/iul.html"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Share this</button><span class="share-note" aria-live="polite"></span></div>
   </div>
 </div>
 
@@ -748,6 +762,31 @@ footer{padding-bottom:120px}
       header.classList.toggle('scrolled', window.scrollY > 10);
     }, { passive: true });
   }
+})();
+</script>
+<script>
+/* ===== Share buttons (PREVIEW addition — not live yet) ===== */
+(function(){
+  function note(btn,msg){
+    var n = btn.parentNode.querySelector('.share-note');
+    if(n){ n.textContent = msg; setTimeout(function(){ n.textContent=''; }, 3200); }
+  }
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url   = btn.getAttribute('data-share-url');
+      var title = btn.getAttribute('data-share-title');
+      var text  = title + ' \u2014 Lennox Benefits Solutions';
+      if (navigator.share) {
+        navigator.share({ title: title, text: text, url: url }).catch(function(){});
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text + ' ' + url).then(
+          function(){ note(btn, 'Link copied \u2014 paste it anywhere to share.'); },
+          function(){ window.prompt('Copy this link:', url); });
+      } else {
+        window.prompt('Copy this link:', url);
+      }
+    });
+  });
 })();
 </script>
 </body>
